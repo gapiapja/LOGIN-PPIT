@@ -1,0 +1,16 @@
+{
+  "name": "login-ppit-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp Bot untuk Peminjaman Barang PPIT Harbin",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.4.0",
+    "qrcode-terminal": "^0.12.0",
+    "moment": "^2.29.4",
+    "node-cron": "^3.0.2"
+  }
+}
